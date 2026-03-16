@@ -1,0 +1,14 @@
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin-left: 50px;
+}
+
+table, th, td {
+    border: 1px solid black;
+    border-collapse: collapse; /* Merges the borders into a single line */
+    padding: 8px; /* Adds space between cell content and borders */
+  }
+
+h1 {
+    text-decoration: underline;
+}
